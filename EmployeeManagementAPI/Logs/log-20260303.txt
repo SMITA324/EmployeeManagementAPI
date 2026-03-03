@@ -1,0 +1,146 @@
+2026-03-03 15:13:23.809 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-03 15:13:23.975 +05:30 [INF] Now listening on: https://localhost:7161
+2026-03-03 15:13:23.978 +05:30 [INF] Now listening on: http://localhost:5284
+2026-03-03 15:13:24.050 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-03 15:13:24.053 +05:30 [INF] Hosting environment: Development
+2026-03-03 15:13:24.054 +05:30 [INF] Content root path: D:\SmartClinicPro\EmployeeManagementAPI\EmployeeManagementAPI
+2026-03-03 15:13:25.443 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/index.html - null null
+2026-03-03 15:13:25.675 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 102.3152 ms
+2026-03-03 15:13:25.685 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/index.html - 200 null text/html;charset=utf-8 245.2803ms
+2026-03-03 15:13:25.713 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_vs/browserLink - null null
+2026-03-03 15:13:25.713 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-03 15:13:25.723 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 9.9365ms
+2026-03-03 15:13:25.751 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.8873ms
+2026-03-03 15:13:25.813 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - null null
+2026-03-03 15:13:25.834 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 16.2742 ms
+2026-03-03 15:13:25.838 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.8975ms
+2026-03-03 15:17:03.654 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/api/Employees?pageNumber=1&pageSize=5&search=IT&sortBy=salary&sortOrder=desc - null null
+2026-03-03 15:17:03.695 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-03 15:17:03.701 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-03-03 15:17:03.704 +05:30 [INF] HTTP GET /api/Employees responded 401 in 42.2119 ms
+2026-03-03 15:17:03.707 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/api/Employees?pageNumber=1&pageSize=5&search=IT&sortBy=salary&sortOrder=desc - 401 0 null 52.5677ms
+2026-03-03 15:24:14.544 +05:30 [INF] User profile is available. Using 'C:\Users\ASUS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-03 15:24:14.660 +05:30 [INF] Now listening on: https://localhost:7161
+2026-03-03 15:24:14.662 +05:30 [INF] Now listening on: http://localhost:5284
+2026-03-03 15:24:14.728 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-03 15:24:14.730 +05:30 [INF] Hosting environment: Development
+2026-03-03 15:24:14.730 +05:30 [INF] Content root path: D:\SmartClinicPro\EmployeeManagementAPI\EmployeeManagementAPI
+2026-03-03 15:24:15.530 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/index.html - null null
+2026-03-03 15:24:15.733 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 94.0323 ms
+2026-03-03 15:24:15.759 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_vs/browserLink - null null
+2026-03-03 15:24:15.760 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-03 15:24:15.764 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/index.html - 200 null text/html;charset=utf-8 232.8402ms
+2026-03-03 15:24:15.773 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 13.0694ms
+2026-03-03 15:24:15.798 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.4122ms
+2026-03-03 15:24:15.847 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - null null
+2026-03-03 15:24:15.868 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 17.6891 ms
+2026-03-03 15:24:15.871 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.106ms
+2026-03-03 15:25:49.310 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/login - application/json 47
+2026-03-03 15:25:49.339 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:25:49.369 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagementAPI.DTOs.LoginDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:25:50.303 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[@__loginDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."Password", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Username" = @__loginDto_Username_0
+LIMIT 1
+2026-03-03 15:25:50.320 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-03 15:25:50.328 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI) in 953.9613ms
+2026-03-03 15:25:50.329 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:25:50.331 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 1016.3320 ms
+2026-03-03 15:25:50.338 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/login - 401 null application/json; charset=utf-8 1028.0325ms
+2026-03-03 15:26:27.714 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/login - application/json 50
+2026-03-03 15:26:27.719 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:26:27.721 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagementAPI.DTOs.LoginDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:26:27.746 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__loginDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."Password", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Username" = @__loginDto_Username_0
+LIMIT 1
+2026-03-03 15:26:27.748 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-03 15:26:27.749 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI) in 25.8421ms
+2026-03-03 15:26:27.750 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:26:27.752 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 34.0284 ms
+2026-03-03 15:26:27.754 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/login - 401 null application/json; charset=utf-8 40.3345ms
+2026-03-03 15:26:31.693 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/login - application/json 50
+2026-03-03 15:26:31.704 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:26:31.710 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagementAPI.DTOs.LoginDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:26:31.760 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__loginDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."Password", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Username" = @__loginDto_Username_0
+LIMIT 1
+2026-03-03 15:26:31.764 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-03 15:26:31.765 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI) in 51.6079ms
+2026-03-03 15:26:31.768 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:26:31.768 +05:30 [INF] HTTP POST /api/Auth/login responded 401 in 66.9057 ms
+2026-03-03 15:26:31.769 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/login - 401 null application/json; charset=utf-8 75.7087ms
+2026-03-03 15:28:41.670 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/login - application/json 54
+2026-03-03 15:28:41.673 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:28:41.674 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagementAPI.DTOs.LoginDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:28:41.680 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__loginDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."Password", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Username" = @__loginDto_Username_0
+LIMIT 1
+2026-03-03 15:28:41.765 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-03 15:28:41.768 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI) in 92.5099ms
+2026-03-03 15:28:41.770 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:28:41.771 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 97.7986 ms
+2026-03-03 15:28:41.772 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/login - 200 null application/json; charset=utf-8 102.1868ms
+2026-03-03 15:30:42.393 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/register - application/json 67
+2026-03-03 15:30:42.447 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Register (EmployeeManagementAPI)'
+2026-03-03 15:30:42.451 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register(EmployeeManagementAPI.DTOs.RegisterDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:30:42.471 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__registerDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."Username" = @__registerDto_Username_0)
+2026-03-03 15:30:42.544 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?', @p1='?', @p2='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("Password", "Role", "Username")
+VALUES (@p0, @p1, @p2)
+RETURNING "Id";
+2026-03-03 15:30:42.559 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-03-03 15:30:42.562 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Register (EmployeeManagementAPI) in 108.7689ms
+2026-03-03 15:30:42.562 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Register (EmployeeManagementAPI)'
+2026-03-03 15:30:42.563 +05:30 [INF] HTTP POST /api/Auth/register responded 200 in 166.7883 ms
+2026-03-03 15:30:42.565 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/register - 200 null text/plain; charset=utf-8 172.0947ms
+2026-03-03 15:33:25.533 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7161/api/Auth/login - application/json 48
+2026-03-03 15:33:25.538 +05:30 [INF] Executing endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:33:25.539 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(EmployeeManagementAPI.DTOs.LoginDto) on controller EmployeeManagementAPI.Controllers.AuthController (EmployeeManagementAPI).
+2026-03-03 15:33:25.674 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__loginDto_Username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."Password", u."Role", u."Username"
+FROM "Users" AS u
+WHERE u."Username" = @__loginDto_Username_0
+LIMIT 1
+2026-03-03 15:33:25.678 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-03 15:33:25.679 +05:30 [INF] Executed action EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI) in 137.6807ms
+2026-03-03 15:33:25.679 +05:30 [INF] Executed endpoint 'EmployeeManagementAPI.Controllers.AuthController.Login (EmployeeManagementAPI)'
+2026-03-03 15:33:25.680 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 143.8817 ms
+2026-03-03 15:33:25.681 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7161/api/Auth/login - 200 null application/json; charset=utf-8 147.4074ms
+2026-03-03 15:57:46.195 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/index.html - null null
+2026-03-03 15:57:46.211 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 5.5541 ms
+2026-03-03 15:57:46.213 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/index.html - 200 null text/html;charset=utf-8 18.2586ms
+2026-03-03 15:57:46.273 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-03 15:57:46.273 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/swagger-ui-bundle.js - null null
+2026-03-03 15:57:46.273 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/swagger-ui.css - null null
+2026-03-03 15:57:46.273 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-03 15:57:46.281 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/_vs/browserLink - null null
+2026-03-03 15:57:46.286 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_framework/aspnetcore-browser-refresh.js - 200 16527 application/javascript; charset=utf-8 12.4981ms
+2026-03-03 15:57:46.303 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.586ms
+2026-03-03 15:57:46.304 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-03-03 15:57:46.304 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-03-03 15:57:46.309 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 31.8118 ms
+2026-03-03 15:57:46.310 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 26.7501 ms
+2026-03-03 15:57:46.312 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/swagger-ui.css - 200 152034 text/css 39.2069ms
+2026-03-03 15:57:46.311 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 37.8903ms
+2026-03-03 15:57:46.325 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-03-03 15:57:46.327 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 45.9928 ms
+2026-03-03 15:57:46.330 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 57.1683ms
+2026-03-03 15:57:46.488 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - null null
+2026-03-03 15:57:46.503 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 12.5354 ms
+2026-03-03 15:57:46.505 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.6469ms
+2026-03-03 15:57:46.512 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7161/swagger/favicon-32x32.png - null null
+2026-03-03 15:57:46.514 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-03-03 15:57:46.516 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 2.6594 ms
+2026-03-03 15:57:46.518 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7161/swagger/favicon-32x32.png - 200 628 image/png 5.923ms

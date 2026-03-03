@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SmartClinicPro\\EmployeeManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\migrations\\20260302083014_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20260302083014_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\migrations\\20260302112020_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20260302112020_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\smartclinicpro\\employeemanagementapi\\employeemanagementapi\\migrations\\20260303061109_adduserstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F85D8CB4-51DF-A1C0-647E-A13C97224B09}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20260303061109_adduserstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\appsettings.Development.json",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.Development.json",
+              "RelativeToolTip": "EmployeeManagementAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T08:00:34.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T06:37:36.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAcwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:19:11.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\appsettings.json",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T08:35:29.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAcwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:46:55.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:21:35.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Program.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:22:39.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeManagementAPI.csproj",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeToolTip": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T09:28:32.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\User.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\User.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:15:38.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Mapping\\MappingProfile.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:41:30.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T10:16:43.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260303061109_AddUsersTable.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260303061109_AddUsersTable.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20260303061109_AddUsersTable.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260303061109_AddUsersTable.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20260303061109_AddUsersTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T06:11:09.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:22:01.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260302112020_AddUserTable.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260302112020_AddUserTable.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20260302112020_AddUserTable.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260302112020_AddUserTable.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20260302112020_AddUserTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:20:21.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\DTOs\\EmployeeDto.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\DTOs\\EmployeeDto.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\DTOs\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:29:07.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260302083014_InitialCreate.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260302083014_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20260302083014_InitialCreate.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20260302083014_InitialCreate.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20260302083014_InitialCreate.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:30:15.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ToolTip": "D:\\SmartClinicPro\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T08:19:00.277Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
